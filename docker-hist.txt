@@ -1,0 +1,40 @@
+    1  apt update -y
+    2  git --version
+    3  git clone https://github.com/mukundDeo9325/student-app-k8s
+    4  ls
+    5  cd student-app-k8s/
+    6  ls
+    7  cd backend/
+    8  ls
+    9  vim src/main/resources/application.properties 
+   10  vim dockerfile
+   11  ls
+   12  vim Dockerfile
+   13  mysql --version
+   14  apt install mysql-client
+   15  mysql -h database-1.cb4ikua4q2za.ap-south-1.rds.amazonaws.com -u admin -prushi2204
+   16  docker build -t backend:v1
+   17  apt install docker.io
+   18  docker build -t backend:v1
+   19  docker build -t backend:v1 .
+   20  docker images
+   21  docker run -d -p 8080:8080 --name backend 9a6789449074
+   22  docker ps
+   23  cd 
+   24  cd student-app-k8s/
+   25  cd frontend/
+   26  ls
+   27  vim .env
+   28  vim Dockerfile
+   29  docker build -t frontend:v2
+   30  docker build -t frontend:v2 .
+   31  docker images
+   32  docker run -d -p 80 --name frontend cbe5181fc693
+   33  docker ps
+   34  docker rm -f 3067829a9db5
+   35  docker ps
+   36  docker ps -a
+   37  docker run -d -p 80:80 --name frontend cbe5181fc693
+   38  docker ps
+   39  cd
+   40  history >> docker-hist.txt
